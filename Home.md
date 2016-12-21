@@ -6,7 +6,6 @@ The package is of the extension from baxter_common,a package from baxter sdk.
 
 # New Feature
 
-## Environment
 ![baxter](https://github.com/birlrobotics/birl_baxter_common/blob/master/media/baxter.png)
 
 The environment for BIRL includes as followed:
