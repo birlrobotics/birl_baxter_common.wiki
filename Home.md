@@ -14,6 +14,7 @@ The environment for BIRL includes as followed:
   3. Force torque sensor and its design
   4. camera gripper and holder designed for camera snap assembly task
   5. some object model for task
+
 For more detail, you can click [New Feature documentation](https://github.com/birlrobotics/birl_baxter_common/wiki/New-Features-documentation)
 
 # Dependence
