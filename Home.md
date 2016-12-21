@@ -14,7 +14,7 @@ The environment for BIRL includes as followed:
   2. Table
   3. Force torque sensor and its design
   4. camera gripper and holder designed for camera snap assembly task
-  5. some object model for assembly task
+  5. some object model for task
 
 # Dependence
 This package depend on baxter_common,baxter_simulator.So you must install [baxter_sdk](http://sdk.rethinkrobotics.com/wiki/Workstation_Setup) and [baxter_simulator](http://sdk.rethinkrobotics.com/wiki/Simulator_Installation).make sure you instatll baxter_sdk and baxter_simulator properly.
