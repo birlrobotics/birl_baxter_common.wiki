@@ -14,6 +14,7 @@ The environment for BIRL includes as followed:
   3. Force torque sensor and its design
   4. camera gripper and holder designed for camera snap assembly task
   5. some object model for task
+For more detail, you can click [New Feature documentation](https://github.com/birlrobotics/birl_baxter_common/wiki/New-Features-documentation)
 
 # Dependence
 This package depend on baxter_common,baxter_simulator.So you must install [baxter_sdk](http://sdk.rethinkrobotics.com/wiki/Workstation_Setup) and [baxter_simulator](http://sdk.rethinkrobotics.com/wiki/Simulator_Installation).make sure you instatll baxter_sdk and baxter_simulator properly.
@@ -33,7 +34,7 @@ roslaunch baxter_gazebo baxter_launch
 2.Install the repo birl_baxter_common and birl_baxter_simulator
 ````
 cd {your_baxter_work_space}/src 
-  (got to your baxter_ws,in my case, cd ~/ros/indigo/baxter_ws/src )
+  (got to your baxter_ws,in my case, cd ~/ros/indigo/baxter_ws/src)
 git clone https://github.com/birlrobotics/birl_baxter_common.git
 git clone https://github.com/birlrobotics/birl_baxter_simulator.git
 cd ..
@@ -61,6 +62,7 @@ or
 roslaunch birl_baxter_description pa_snap_gazebo.launch
 roslaunch birl_sim_examples pa_box.py
 ````
+
 # Mechanical design source
 Here are the repo which contain our mechanical design source[birl_baxter_hands](https://github.com/birlrobotics/birl_baxter_hands)
 
