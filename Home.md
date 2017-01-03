@@ -1,47 +1,50 @@
 # birl_baxter_common
 
 # Purpose
-This package is used for applying Baxter robot from rethink robotics inc to experiments of our lab,BIRL.
-The package is of the extension from baxter_common,a package from baxter sdk.
+This package is used for applying Baxter robot from rethink robotics inc to experiments of our lab, BIRL.
+The package is an the extension from baxter_common, a package from the baxter sdk.
 
-# New Feature
+# New Features
 
 ![baxter](https://github.com/birlrobotics/birl_baxter_common/blob/master/media/baxter.png)
 
-The environment for BIRL includes as followed:
+The environment for BIRL experiments includes as follows:
   1.  Asus xtion camera sensor and camera frame
   2. Table
-  3. Force torque sensor and its design
-  4. camera gripper and holder designed for camera snap assembly task
-  5. some object model for task
+  3. A Wacoh force torque sensor and its design
+  4. A in house designed plastic camera gripper holder used for a camera snap assembly task
+  5. A few other object models for the task
 
-For more detail, you can click [New Feature documentation](https://github.com/birlrobotics/birl_baxter_common/wiki/New-Features-documentation)
+The number of tasks that we currently support are:
+ 1. A pick and place demo.
+ 2. A one arm snap assembly using a plastic camera mold with male and female parts. 
 
-# Dependence
-This package depend on baxter_common,baxter_simulator.So you must install [baxter_sdk](http://sdk.rethinkrobotics.com/wiki/Workstation_Setup) and [baxter_simulator](http://sdk.rethinkrobotics.com/wiki/Simulator_Installation).make sure you instatll baxter_sdk and baxter_simulator properly.
+For more details, you can click: [New Feature documentation](https://github.com/birlrobotics/birl_baxter_common/wiki/New-Features-documentation)
 
-# Installation
-1.First of all you should install 
+# Dependencies
+This package depends on baxter_common and baxter_simulator. So you must install the [baxter_sdk](http://sdk.rethinkrobotics.com/wiki/Workstation_Setup) and [baxter_simulator](http://sdk.rethinkrobotics.com/wiki/Simulator_Installation).
+
+# Baxter SDK and Simulator Installation
+1. Install 
 - [baxter_sdk](http://sdk.rethinkrobotics.com/wiki/Workstation_Setup) 
 - [baxter_simulator](http://sdk.rethinkrobotics.com/wiki/Simulator_Installation).
 
-  Please follow the installation wiki on rethink robotics official website  
+  Please follow the installation on the Rethink Robotics official website.  
 
-  you can try this to check if your baxter gazebo environment is setup well
+  You can verify you have properly installed the repo, if you can launch the following: 
 ````
 roslaunch baxter_gazebo baxter_launch 
 ```` 
  
-2.Install the repo birl_baxter_common and birl_baxter_simulator
+2. Install the birl_baxter_common and birl_baxter_simulator repositories:
 ````
-cd {your_baxter_work_space}/src 
-  (got to your baxter_ws,in my case, cd ~/ros/indigo/baxter_ws/src)
+$ cd {your_baxter_work_space}/src // in my case ~/ros/indigo/baxter_ws/src
 git clone https://github.com/birlrobotics/birl_baxter_common.git
 git clone https://github.com/birlrobotics/birl_baxter_simulator.git
 cd ..
 catkin_make
 ````
-finish  installing, enjoy!
+That is all you need to do. Test it.
 
 # Launch examples
 For the box assembly task with baxter
@@ -65,7 +68,7 @@ roslaunch birl_sim_examples pa_box.py
 ````
 
 # Mechanical design source
-Here are the repo which contain our mechanical design source[birl_baxter_hands](https://github.com/birlrobotics/birl_baxter_hands)
+To access the repo with the hardware design of the FT sensor, grippers, and objects, see: [birl_baxter_hands](https://github.com/birlrobotics/birl_baxter_hands)
 
 # Learn more about BIRL
-Welcome to [BIRL](https://github.com/birlrobotics/birl_baxter/wiki)
+Our central baxter repository has more information about a variety of packages that we support: [BIRL Baxter](https://github.com/birlrobotics/birl_baxter/wiki)
