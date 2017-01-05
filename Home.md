@@ -1,23 +1,24 @@
 # birl_baxter_common
 
 # Purpose
-This package is used for applying Baxter robot from rethink robotics inc to experiments of our lab, BIRL.
-The package is an the extension from baxter_common, a package from the baxter sdk.
+This package is used for applying Baxter from rethink robotics inc in experiments of our lab, BIRL.
+It is an the extension from baxter_common, a package from the baxter sdk.
 
 # New Features
 
-![baxter](https://github.com/birlrobotics/birl_baxter_common/blob/master/media/baxter.png)
+![baxter](https://github.com/birlrobotics/birl_baxter_common/blob/master/media/full.png)
 
 The environment for BIRL experiments includes as follows:
   1.  Asus xtion camera sensor and camera frame
-  2. Table
-  3. A Wacoh force torque sensor and its design
-  4. A in house designed plastic camera gripper holder used for a camera snap assembly task
-  5. A few other object models for the task
+  2.  Table
+  3.  WACOH force torque sensor and its design
+  4.  A in house designed plastic camera gripper holder used for a camera snap assembly task
+  5.  A few other object models for the tasks
 
 The number of tasks that we currently support are:
- 1. A pick and place demo.
- 2. A one arm snap assembly using a plastic camera mold with male and female parts. 
+ 1. A pick and place box.
+ 2. A one-arm box assembly
+ 3. A one-arm snap assembly using a plastic camera mold with male and female parts. 
 
 For more details, you can click: [New Feature documentation](https://github.com/birlrobotics/birl_baxter_common/wiki/New-Features-documentation)
 
@@ -44,27 +45,43 @@ git clone https://github.com/birlrobotics/birl_baxter_simulator.git
 cd ..
 catkin_make
 ````
-That is all you need to do. Test it.
+And finished! Enjoy it.
 
 # Launch examples
-For the box assembly task with baxter
+Task1: A one-arm box assembly
+    Description: Try to assembly the male box on the female box with one arm.
 ````
-roslaunch birl_sim_examples pa_box_gazebo.launch
-````
-or 
-````
-roslaunch birl_baxter_description pa_box_gazebo.launch
-roslaunch birl_sim_examples pa_box.py
+roslaunch birl_sim_examples place_box.launch
 ````
 
-For the snap assembly task with baxter
+Task2: A one-arm snap assembly using a plastic camera mold with male and female parts
+    Description: Try to assembly the male snap on the female snap using a plastic camera mold with one arm
 ````
-roslaunch birl_sim_examples pa_snap_gazebo.launch
+roslaunch birl_sim_examples place_snap.launch
 ````
-or 
+
+Task3: Pick and place the box
+    Description: Pick and place the box on the table with two goals.
 ````
-roslaunch birl_baxter_description pa_snap_gazebo.launch
-roslaunch birl_sim_examples pa_box.py
+roslaunch birl_sim_examples pick_n_place_box.launch
+````
+
+# Learn more
+If you want to look into the raw files, you can find the files blow:
+
+Environment raw launch files, you can find the launches files here:
+````
+roscd birl_baxter_description/launch
+````
+
+Manipulation examples file, you can find here:
+````
+roscd birl_sim_examples/scripts
+````
+
+URDF file, you can find here
+````
+roscd birl_baxter_description/urdf
 ````
 
 # Mechanical design source
