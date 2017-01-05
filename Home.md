@@ -1,8 +1,8 @@
 # birl_baxter_common
 
 # Purpose
-This package is used for applying Baxter from rethink robotics inc in experiments of our lab, BIRL.
-It is an the extension from baxter_common, a package from the baxter sdk.
+This package is used for applying Baxter from rethink robotics inc in experiments of our lab, [BIRL](https://github.com/birlrobotics/birl_baxter/wiki).
+It is an the extension from [baxter_common](https://github.com/RethinkRobotics/baxter_common), a package from the baxter sdk.
 
 # New Features
 
@@ -25,19 +25,21 @@ For more details, you can click: [New Feature documentation](https://github.com/
 # Dependencies
 This package depends on baxter_common and baxter_simulator. So you must install the [baxter_sdk](http://sdk.rethinkrobotics.com/wiki/Workstation_Setup) and [baxter_simulator](http://sdk.rethinkrobotics.com/wiki/Simulator_Installation).
 
-# Baxter SDK and Simulator Installation
-1. Install
-- [baxter_sdk](http://sdk.rethinkrobotics.com/wiki/Workstation_Setup) 
-- [baxter_simulator](http://sdk.rethinkrobotics.com/wiki/Simulator_Installation).
+# Installation
+1. Install **baxter_sdk** and **baxter_simulator**
+
+   - [baxter_sdk](http://sdk.rethinkrobotics.com/wiki/Workstation_Setup) 
+
+   - [baxter_simulator](http://sdk.rethinkrobotics.com/wiki/Simulator_Installation).
 
   Please follow the installation of **baxter_sdk** and **baxter_simulator** on the Rethink Robotics official website.  
 
-  You can check it after installation to find if you installed properly: 
-````
-roslaunch baxter_gazebo baxter_world.aunch 
-```` 
+  You can check it after installation to find if you installed properly by a simple command: 
+#
+    roslaunch baxter_gazebo baxter_world.launch 
+
  
-2. Install the birl_baxter_common and birl_baxter_simulator repositories:
+2. Install the **birl_baxter_common** and **birl_baxter_simulator** repositories:
 ````
 $ cd {your_baxter_work_space}/src // in my case ~/ros/indigo/baxter_ws/src
 git clone https://github.com/birlrobotics/birl_baxter_common.git
@@ -45,7 +47,7 @@ git clone https://github.com/birlrobotics/birl_baxter_simulator.git
 cd ..
 catkin_make
 ````
-And finished! Enjoy it.
+ And finished! Enjoy it.
 
 # Launch Examples
 **Task1**: A one-arm box assembly
