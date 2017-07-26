@@ -3,28 +3,15 @@
 # New Features
 ![baxter](https://github.com/birlrobotics/birl_baxter_common/blob/master/media/full.png)
 
-The environment for BIRL experiments includes as follows:
-  - Asus xtion camera sensor and camera frame
-  - Table
-  - WACOH force torque sensor and its design
-  - A in house designed plastic camera gripper holder used for a camera snap assembly task
-  - A few other object models for the tasks
+New features for baxter simulation environment compared to the default one:
 
-A number of tasks that we currently offer：
-- **Task1**: A one-arm box assembly
-    
-  **[Description]**: Try to assembly the male box on the female box with one arm.
-
-- **Task2:** A one-arm snap assembly using a plastic camera mold with male and female parts
-
-  **[Description]:** Try to assembly the male snap on the female snap using a plastic camera mold with one arm
-
-- **Task3:** Pick and place the box
-
-  **[Description]:** Pick and place the box on the table with two goals.
+  -  Asus xtion camera sensor and camera frame
+  -  Experimental table
+  -  WACOH force torque sensor and its design
+  -  A in-house designed plastic camera gripper holder used for a camera snap assembly task
 
 
-## Asus xtion camera sensor and camera frame, table
+## Asus Xtion camera sensor and Camera Frame, Table
 Asus xtion is used for capturing the object position. And we do experiment on the table.
 
 ## Force Torque Sensor (**FT**)
@@ -65,6 +52,3 @@ The box
 The snap
 
 ![snap](https://github.com/birlrobotics/birl_baxter_common/blob/master/media/snap.png)
-
-
-And there will be more objects for our future experiments!
