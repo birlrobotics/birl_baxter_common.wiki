@@ -17,7 +17,6 @@ New features for baxter simulation environment compared to the default one:
 
 For more details, you can click: [New Feature documentation](https://github.com/birlrobotics/birl_baxter_common/wiki/New-Features-documentation)
 
-For more details, you can click: [New Feature documentation](https://github.com/birlrobotics/birl_baxter_common/wiki/New-Features-documentation)
 
 # Dependencies
 
